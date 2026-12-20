@@ -6,7 +6,7 @@
 </div>
 
 ## 💻 Analista de Sistemas | Técnico Programador 
-## 📊 Python, SQL, IA 
+## 📊 Python, Java, SQL, IA 
 
  Me interesa comprender cómo funcionan los sistemas, analizar problemas y desarrollar soluciones informáticas.
 
