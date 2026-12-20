@@ -1,7 +1,7 @@
 # 👋 Hola, soy Alejandro Lopez  
 
 <div align="center">
-  <img src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="600" height="300"/>
+  <img src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="500" height="300"/>
 </div>
 </div>
 
@@ -42,14 +42,6 @@ Catálogo digital de productos pedagógicos y apoyos visuales.
 **Tecnologías:** React · JavaScript · Vite · Tailwind CSS
 
 --- 
-
-
-### 📊 GitHub Stats  
-
-![Alejandro's GitHub stats](https://github-readme-stats.vercel.app/api?username=Alejandro-lopez1&show_icons=true&theme=radical)  
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Alejandro-lopez1&layout=compact&theme=radical)  
-
 ## 🛠️ Tecnologías y herramientas
 
 ### Lenguajes
