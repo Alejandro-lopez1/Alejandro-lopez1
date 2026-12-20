@@ -13,7 +13,20 @@
  Construyo aplicaciones propias y para clientes.
  Trabajo con: lógica de negocio, bases de datos y desarrollo de soluciones con tecnologías modernas y robustas.
 
-### 📌 Proyectos destacados 
+---
+## 📌 Proyectos destacados 
+
+### 🛒 [Popé — Sistema de gestión comercial] (https://tienda-pope.netlify.app)
+Aplicación web de gestión comercial desarrollada para un emprendimeinto.
+
+- Desarrollé la aplicación desde cero a partir de las necesidades del cliente.
+- Implementé funcionalidades de gestión comercial.
+- Trabajé con la persistencia de datos mediante PostgreSQL.
+- Realicé correcciones de bugs y ajustes en producción.
+- Mantuve la aplicación operativa después de su entrega.
+
+**Tecnologías:** Python · Django · PostgreSQL
+
 
 ### 🏍️ [MotoFix](https://github.com/Alejandro-lopez1/MotoFix)
 Sistema de gestión para talleres de motocicletas.
@@ -42,9 +55,14 @@ Catálogo digital de productos pedagógicos y apoyos visuales.
 **Tecnologías:** React · JavaScript · Vite · Tailwind CSS
 
 --- 
-
+## 📚 Actualmente aprendiendo
+- Java y desarrollo de aplicaciones.
+- SQL y gestión de bases de datos.
+- SAP S/4HANA y procesos empresariales.
+- Linux, redes y administración de sistemas.
 ## 🛠️ Tecnologías y herramientas
 
+---
 ### 💻 Lenguajes
 ![Java](https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=00C853)
 ![SQL](https://img.shields.io/badge/SQL-000000?style=for-the-badge&logo=postgresql&logoColor=00C853)
