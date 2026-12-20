@@ -16,7 +16,7 @@
 ---
 ## 📌 Proyectos destacados 
 
-### 🛒 [Popé — Sistema de gestión comercial] (https://tienda-pope.netlify.app)
+### 🛒 [Popé — Sistema de gestión comercial](https://tienda-pope.netlify.app)
 Aplicación web de gestión comercial desarrollada para un emprendimeinto.
 
 - Desarrollé la aplicación desde cero a partir de las necesidades del cliente.
@@ -36,7 +36,7 @@ Sistema de gestión para talleres de motocicletas.
 
 **Tecnologías:** React · Django · PostgreSQL · Docker
 
-### 🍳 [¿Qué cocino?](https://github.com/Alejandro-lopez1/que-cocino)
+### 🍳 [¿Qué cocino?](https://github.com/Alejandro-lopez1/que-cocino) (https://que-cocino.pages.dev/)
 Aplicación que genera recetas según los ingredientes disponibles.
 
 - Generación de recetas mediante inteligencia artificial.
@@ -45,7 +45,7 @@ Aplicación que genera recetas según los ingredientes disponibles.
 
 **Tecnologías:** React · Supabase · Groq API · Cloudflare Pages
 
-### 🧩 [Piktogramas](https://github.com/Alejandro-lopez1/-ktogramas)
+### 🧩 [Piktogramas](https://github.com/Alejandro-lopez1/-ktogramas)(https://piktogramas.netlify.app/)
 Catálogo digital de productos pedagógicos y apoyos visuales.
 
 - Catálogo organizado por categorías.
