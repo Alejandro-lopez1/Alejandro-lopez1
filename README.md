@@ -36,7 +36,7 @@ Sistema de gestión para talleres de motocicletas.
 
 **Tecnologías:** React · Django · PostgreSQL · Docker
 
-### 🍳 [¿Qué cocino?](https://github.com/Alejandro-lopez1/que-cocino) (https://que-cocino.pages.dev/)
+### 🍳 [¿Qué cocino?](https://que-cocino.pages.dev/)
 Aplicación que genera recetas según los ingredientes disponibles.
 
 - Generación de recetas mediante inteligencia artificial.
@@ -45,7 +45,7 @@ Aplicación que genera recetas según los ingredientes disponibles.
 
 **Tecnologías:** React · Supabase · Groq API · Cloudflare Pages
 
-### 🧩 [Piktogramas](https://github.com/Alejandro-lopez1/-ktogramas)(https://piktogramas.netlify.app/)
+### 🧩 [Piktogramas](https://piktogramas.netlify.app/)
 Catálogo digital de productos pedagógicos y apoyos visuales.
 
 - Catálogo organizado por categorías.
